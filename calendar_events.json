@@ -70,5 +70,17 @@
     "prezzo_eur": 0.0,
     "ical_uid": "712bdb342cf6b1db131b0e2003440b0b@booking.com",
     "created_at": "2026-11-02T09:45:26"
+  },
+  "booking_d87178bf2e4f": {
+    "canale": "booking",
+    "code": "d87178bf2e4f",
+    "checkin": "11/01/2027",
+    "checkout": "15/01/2027",
+    "stato": "pending_details",
+    "nome": "",
+    "num_ospiti": 0,
+    "prezzo_eur": 0.0,
+    "ical_uid": "d87178bf2e4faa05d0e561f3e091a057@booking.com",
+    "created_at": "2026-12-09T12:15:29"
   }
 }
