@@ -62,13 +62,13 @@
   "booking_712bdb342cf6": {
     "canale": "booking",
     "code": "712bdb342cf6",
-    "checkin": "30/12/2026",
+    "checkin": "31/12/2026",
     "checkout": "01/01/2027",
     "stato": "pending_details",
     "nome": "",
     "num_ospiti": 0,
     "prezzo_eur": 0.0,
-    "ical_uid": "5021dee110068eefddcdc651256f31b1@booking.com",
+    "ical_uid": "56617c07ac9ba59cfb9968d87eaaac0d@booking.com",
     "created_at": "2026-11-02T09:45:26"
   },
   "booking_d87178bf2e4f": {
