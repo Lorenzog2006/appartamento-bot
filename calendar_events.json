@@ -27,7 +27,7 @@
     "canale": "booking",
     "code": "0b726fbbf70c",
     "checkin": "01/01/2028",
-    "checkout": "30/06/2028",
+    "checkout": "01/07/2028",
     "stato": "seeded",
     "nome": "",
     "num_ospiti": 0,
@@ -62,13 +62,13 @@
   "booking_712bdb342cf6": {
     "canale": "booking",
     "code": "712bdb342cf6",
-    "checkin": "31/12/2026",
+    "checkin": "01/01/2027",
     "checkout": "02/01/2027",
     "stato": "pending_details",
     "nome": "",
     "num_ospiti": 0,
     "prezzo_eur": 0.0,
-    "ical_uid": "56617c07ac9ba59cfb9968d87eaaac0d@booking.com",
+    "ical_uid": "b604694acca879aba7a1b300ca8832f5@booking.com",
     "created_at": "2026-11-02T09:45:26"
   },
   "booking_d87178bf2e4f": {
