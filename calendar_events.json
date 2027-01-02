@@ -26,13 +26,13 @@
   "booking_0b726fbbf70c": {
     "canale": "booking",
     "code": "0b726fbbf70c",
-    "checkin": "02/01/2028",
+    "checkin": "03/01/2028",
     "checkout": "02/07/2028",
     "stato": "seeded",
     "nome": "",
     "num_ospiti": 0,
     "prezzo_eur": 0.0,
-    "ical_uid": "b1a396a12225e3462e46bc3c9a858304@booking.com",
+    "ical_uid": "7720abbecebf87489b2d71d32aee3f7a@booking.com",
     "created_at": "2026-10-15T04:30:39"
   },
   "booking_c3d178660a93": {
